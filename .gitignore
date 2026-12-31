@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+
+.venv/
+venv/
+
+__pycache__/
+*.py[cod]
+
+.vscode/
+
+Resumes/
+*.pdf
+*.docx
+
+.pytest_cache/
